@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="ra-phone" x1="7" y1="4" x2="25" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="0.52" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1E40AF"/>
+    </linearGradient>
+    <linearGradient id="ra-badge" x1="21" y1="19" x2="33" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <rect x="7.25" y="3.25" width="17.5" height="29" rx="4.6" stroke="url(#ra-phone)" stroke-width="2.5"/>
+  <path d="M13.75 6.9H18.25" stroke="#93C5FD" stroke-width="1.35" stroke-linecap="round"/>
+  <path d="M14.3 27.9H17.7" stroke="url(#ra-phone)" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="26" cy="25.5" r="7" fill="url(#ra-badge)"/>
+  <path d="M22.65 25.65L24.85 27.85L29.25 23.35" stroke="#FFFFFF" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

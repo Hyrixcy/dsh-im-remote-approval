@@ -1,0 +1,14 @@
+- insert:
+    - id: dsh-im-remote-approval
+      name: dsh-im-remote-approval
+      config:
+        enabled: true
+        botId: ''
+        targetId: remote-approval
+        targetName: 手机远程授权
+        targetKind: user
+        targetRoute: null
+        channel: weixin
+        setupTimeoutMs: 6000
+        maxOperationChars: 70
+        fallbackAlert: true

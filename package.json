@@ -1,0 +1,51 @@
+{
+  "name": "dsh-im-remote-approval",
+  "version": "0.3.0",
+  "description": "Queues manual DSH tool approvals, sends concise Chinese summaries with session, permission, reason, and queue position through dsh-im's native phone approval flow, and advances to the next request after either the desktop or phone decision.",
+  "homepage": "https://github.com/Hyrixcy/dsh-im-remote-approval#readme",
+  "bugs": {
+    "url": "https://github.com/Hyrixcy/dsh-im-remote-approval/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "approval",
+    "remote-approval",
+    "weixin"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hyrixcy/dsh-im-remote-approval.git"
+  },
+  "type": "module",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "icon-180.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT"
+}
