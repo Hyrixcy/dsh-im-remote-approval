@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Phone remote approval",
+    "description": "Queues manual DSH tool approvals FIFO and sends concise Chinese summaries through dsh-im's native phone approval flow to a Weixin private chat, including the source session, a Chinese permission name, the reason, a short operation preview, and the queue position and waiting count. After either the phone or the desktop decides the active request, the next one is presented automatically. For a desktop decision, dsh-im's own completion notice tells the phone the outcome; the plugin sends a fallback alert if the phone channel cannot be established. Calls automatically allowed by Auto review or Full access never reach the approval stage and are not pushed. Requires a connected Weixin bot and dsh-im 5.16.3; automatic binding currently supports Weixin private-chat targets only. The plugin temporarily changes the chat binding and sync switch, so a failed cleanup or a DSH crash/restart may require checking dsh-im settings."
+  }
+}
